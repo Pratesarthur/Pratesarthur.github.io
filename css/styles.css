@@ -1,0 +1,374 @@
+:root {
+    --primary-color: #007bff;
+    --background-light: #ffffff;
+    --background-section: #f8f9fa;
+    --text-dark: #212529;
+    --text-gray: #6c757d;
+    --border-color: #dee2e6;
+    --spacing: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    scroll-behavior: smooth;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--text-dark);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing);
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.highlight-text {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('https://via.placeholder.com/1920x1080/F8F9FA/007BFF?text=Fundo+Claro+Tecnologico') no-repeat center center/cover;
+    position: relative;
+    color: var(--text-dark);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    z-index: 1;
+}
+
+.hero .container {
+    z-index: 2;
+    padding: 100px 0;
+}
+
+.hero-name {
+    font-size: 4em;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+}
+
+.hero-title {
+    font-size: 1.5em;
+    color: var(--text-gray);
+    margin-bottom: 30px;
+}
+
+.main-nav {
+    margin: 20px 0 40px;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 15px 0;
+}
+
+.main-nav a {
+    color: var(--text-dark);
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+    font-size: 1.1em;
+}
+
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+
+.social-links a {
+    font-size: 1.8em;
+    margin: 0 10px;
+    color: var(--text-dark);
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.social-links.large-icons a {
+    font-size: 2.5em;
+    color: var(--text-dark); 
+}
+
+.section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.dark-bg {
+    background-color: var(--background-section);
+}
+
+#about .container {
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 2;
+    min-width: 300px;
+}
+
+.about-image {
+    flex: 1;
+    max-width: 250px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+#about p {
+    margin-bottom: var(--spacing);
+    color: var(--text-dark);
+    font-size: 1.1em;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing);
+    margin-top: 40px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.skill-card {
+    background-color: var(--background-light);
+    padding: var(--spacing);
+    border-radius: 8px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.skill-card i {
+    font-size: 3em;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.skill-card h4 {
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.skill-card p {
+    color: var(--text-gray);
+    font-size: 0.9em;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: left;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.project-card {
+    background-color: var(--background-light);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid var(--border-color);
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.project-card img {
+    width: 200px;
+    height: 200px;
+    display: block;
+}
+
+.project-card h3 {
+    padding: 15px var(--spacing) 5px;
+    color: var(--primary-color);
+}
+
+.project-card p {
+    padding: 0 var(--spacing) 20px;
+    color: var(--text-dark);
+    font-size: 0.95em;
+}
+
+.project-card .tag,
+.project-links {
+    display: none; 
+}
+
+
+.contact-info {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+    font-size: 1.1em;
+    color: var(--text-dark); 
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    color: var(--text-dark); 
+}
+
+.contact-info a {
+    color: var(--primary-color); 
+}
+
+.contact-info .highlight {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+footer {
+    background-color: var(--text-dark);
+    padding: 20px 0;
+    text-align: center;
+    color: var(--text-gray);
+    font-size: 0.9em;
+}
+
+footer p {
+    color: var(--text-gray);
+}
+
+@media (max-width: 768px) {
+    .hero-name {
+        font-size: 3em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0;
+    }
+    
+    .main-nav a {
+        margin: 5px 10px;
+        font-size: 1em;
+    }
+    
+    .skills-grid {
+        flex-direction: column;
+        max-width: none; 
+    }
+
+    .skill-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .project-grid {
+        grid-template-columns: 1fr;
+        max-width: none;
+    }
+
+    .project-card {
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    #about .container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .about-text {
+        order: 2;
+    }
+    .about-image {
+        order: 1;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+    .Foto_sinuca {
+    height: 50px;
+    width: 50px;
+    }
+}
